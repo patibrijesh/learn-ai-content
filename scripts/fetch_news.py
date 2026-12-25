@@ -9,7 +9,7 @@ FEEDS = [
     ("Hugging Face", "https://huggingface.co/blog/feed.xml"),
     ("AWS", "https://aws.amazon.com/blogs/machine-learning/feed/"),
 ]
-WEEKS, PER_SOURCE_PER_WEEK, SUMMARY_CHARS = 8, 5, 300
+WEEKS, PER_SOURCE_PER_WEEK, SUMMARY_CHARS = 4, 3, 300
 
 
 def text(value):
