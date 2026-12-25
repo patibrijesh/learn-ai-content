@@ -1,6 +1,796 @@
-{"updated":"2026-12-25T00:00:00Z","items":[
-{"source":"Google DeepMind","date":"2026-12-21","title":"Bringing real-time security oversight to AI agents","url":"https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/","summary":"A second agent checks what an AI agent is about to do, before it does it. It aims to stop prompt injection: hidden instructions that hijack an agent. It has started reaching people through Google Antigravity and the Gemini app."},
-{"source":"Google DeepMind","date":"2026-12-18","title":"Introducing Gemini Helium","url":"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/","summary":"A faster Gemini model for high-volume work and teams of subagents. Priced at $1.50 per million input tokens and $7.50 per million output tokens. Available in the Gemini app and the Gemini API."},
-{"source":"OpenAI","date":"2026-12-18","title":"Introducing GPT-Live-1.2 with full-duplex video","url":"https://openai.com/index/introducing-gpt-live-1-2/","summary":"A voice model that can listen, speak and see at the same time. You can show it your camera or your phone screen while you talk. Developers can use it through the OpenAI API."},
-{"source":"Google DeepMind","date":"2026-12-16","title":"Advancing frontier cyber defense with Gemini Titanium","url":"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/","summary":"A Gemini model built for cyber defense. It works on finding and patching software weaknesses. Only approved partners can use it."}
-]}
+{
+ "updated": "2026-12-25T21:18:36Z",
+ "items": [
+  {
+   "source": "AWS",
+   "date": "2026-12-24",
+   "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+   "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+   "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-23",
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-23",
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+  },
+  {
+   "source": "AWS",
+   "date": "2026-12-23",
+   "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+   "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session."
+  },
+  {
+   "source": "AWS",
+   "date": "2026-12-23",
+   "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+   "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick."
+  },
+  {
+   "source": "AWS",
+   "date": "2026-12-23",
+   "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+   "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+   "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-22",
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-22",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-22",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-12-22",
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent."
+  },
+  {
+   "source": "AWS",
+   "date": "2026-12-22",
+   "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+   "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces."
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-12-21",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-12-21",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "summary": ""
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-18",
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-18",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-18",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-18",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-18",
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-12-18",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-12-18",
+   "title": "Introducing Gemini Helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "summary": "A faster Gemini model for high-volume work and teams of subagents. Priced at $1.50 per million input tokens and $7.50 per million output tokens. Available in the Gemini app and the Gemini API."
+  },
+  {
+   "source": "AWS",
+   "date": "2026-12-18",
+   "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+   "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+   "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets."
+  },
+  {
+   "source": "AWS",
+   "date": "2026-12-18",
+   "title": "Introducing GLM 5.4 on Amazon Bedrock",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+   "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding."
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-12-17",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-12-17",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-12-17",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-12-17",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-12-16",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-12-16",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-12-16",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "summary": "A Gemini model built for cyber defense. It works on finding and patching software weaknesses. Only approved partners can use it."
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-12-15",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "summary": ""
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-11",
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-11",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-12-11",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-12-11",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-12-11",
+   "title": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-10",
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-10",
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-10",
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-12-10",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-12-10",
+   "title": "Phonon TTS now speaks 15 languages",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-12-10",
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-12-10",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-12-10",
+   "title": "Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-12-08",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-12-08",
+   "title": "Introducing Gemini Helium",
+   "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "summary": ""
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-05",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-04",
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-04",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-12-04",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://huggingface.co/blog/qwen4",
+   "summary": ""
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-03",
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-12-03",
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-12-02",
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-12-02",
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-12-01",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-12-01",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-30",
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-30",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-28",
+   "title": "Evaluating agents entirely on the Hub",
+   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-27",
+   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+   "url": "https://huggingface.co/blog/video-trainium3",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-26",
+   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "url": "https://huggingface.co/blog/training-swarms",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-26",
+   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-25",
+   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+   "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+   "summary": ""
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-24",
+   "title": "Searching for distant planets with Astra",
+   "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+   "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-24",
+   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-24",
+   "title": "How Intentful uses dots to make more time for growth",
+   "url": "https://openai.com/business/customer-stories/intentful-dots",
+   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-24",
+   "title": "How iFood scales coding agents across 15,000 repositories",
+   "url": "https://openai.com/business/customer-stories/ifood",
+   "summary": ""
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-24",
+   "title": "Clay helps sales teams win with Codex and ChatGPT",
+   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+   "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-11-24",
+   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+   "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra."
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-11-23",
+   "title": "Finding faster quantum algorithms with agents and formal verification",
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-22",
+   "title": "Perplexity and Intelligence",
+   "url": "https://openai.com/index/perplexity-and-intelligence",
+   "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-20",
+   "title": "Can AI help scientists identify promising drug candidates?",
+   "url": "https://openai.com/index/introducing-medchembench",
+   "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-20",
+   "title": "Combatting adversarial distillation",
+   "url": "https://openai.com/index/combatting-adversarial-distillation",
+   "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-20",
+   "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+   "url": "https://openai.com/business/customer-stories/hebbia",
+   "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality."
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-20",
+   "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+   "url": "https://huggingface.co/blog/inkling2mini",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-20",
+   "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+   "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+   "summary": ""
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-19",
+   "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+   "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+   "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast."
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-18",
+   "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+   "url": "https://huggingface.co/blog/rumble-2-flash",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-18",
+   "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+   "url": "https://huggingface.co/blog/moe-expert-streaming",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-18",
+   "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+   "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-11-18",
+   "title": "Introducing Gemini 4 Neon",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-11-18",
+   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-11-18",
+   "title": "Genie 4 is now available",
+   "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+   "summary": ""
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-15",
+   "title": "A step toward defining the Standard Model on a lattice",
+   "url": "https://openai.com/index/step-toward-defining-the-standard-model",
+   "summary": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-15",
+   "title": "Our new blog for science",
+   "url": "https://openai.com/index/our-new-blog-for-science",
+   "summary": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-13",
+   "title": "Introducing ChatGPT Wallet",
+   "url": "https://openai.com/index/introducing-chatgpt-wallet",
+   "summary": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-13",
+   "title": "Shield helps technicians hand off legacy portal work with OpenAI",
+   "url": "https://openai.com/business/customer-stories/shield",
+   "summary": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-12",
+   "title": "Gilbert + Tobin rethinks the business of law with AI",
+   "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
+   "summary": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin."
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-12",
+   "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+   "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-12",
+   "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+   "url": "https://huggingface.co/blog/3d-lora-finetuning",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-11-12",
+   "title": "Introducing Gemini 4 Hydrogen",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-11",
+   "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+   "url": "https://huggingface.co/blog/token-pooling",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-11",
+   "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+   "url": "https://huggingface.co/blog/qvac/botpsy",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-11-11",
+   "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+   "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+   "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease."
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-10",
+   "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+   "url": "https://huggingface.co/blog/hub-gcp-marketplace",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-11-10",
+   "title": "Opening the datasets behind our AI weather models",
+   "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+   "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly."
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-11-10",
+   "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+   "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+   "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption."
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-11-10",
+   "title": "Gemini 4 Carbon is now available",
+   "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+   "summary": ""
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-06",
+   "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
+   "url": "https://openai.com/index/partnering-with-hacktron",
+   "summary": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-06",
+   "title": "Measuring how AI agents handle everyday wet-lab science",
+   "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
+   "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science."
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-06",
+   "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+   "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+   "summary": ""
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-05",
+   "title": "Setting a new standard for responsible AI infrastructure",
+   "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
+   "summary": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-05",
+   "title": "Merge builds product and business tools with OpenAI technology",
+   "url": "https://openai.com/index/merge-builds-with-openai",
+   "summary": "Merge uses GPT-6 Astra, ChatGPT, and Codex to review product code and support marketing. Its teams also use AI to plan executive dinners and prepare sales updates."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-11-05",
+   "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
+   "url": "https://openai.com/index/introducing-gpt-6-cyber",
+   "summary": "Introducing GPT‑6 Cyber, OpenAI’s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope."
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-05",
+   "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
+   "url": "https://huggingface.co/blog/phonon-tts",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-11-05",
+   "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+   "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-04",
+   "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
+   "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-03",
+   "title": "Transformers Model Integration Contracts",
+   "url": "https://huggingface.co/blog/transformers-mic",
+   "summary": ""
+  },
+  {
+   "source": "Hugging Face",
+   "date": "2026-11-03",
+   "title": "Palette: teaching a small model to build decks in your design language",
+   "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
+   "summary": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-11-03",
+   "title": "Agentic cheminformatics with Google Antigravity",
+   "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+   "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-10-30",
+   "title": "Making it easier for websites to express AI training preferences",
+   "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
+   "summary": "OpenAI will honor a shared robots.txt signal to help website operators communicate their AI training preferences to participating providers."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-10-30",
+   "title": "Fair use benefits everyone",
+   "url": "https://openai.com/index/fair-use-benefits-everyone",
+   "summary": "OpenAI shares excerpts from court briefs by creators, academics, accessibility advocates, and legal experts, among others, on how fair use supports AI training and innovation."
+  },
+  {
+   "source": "OpenAI",
+   "date": "2026-10-30",
+   "title": "Community safety report and new protections for teens",
+   "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
+   "summary": "OpenAI is strengthening violence prevention in ChatGPT with expanded safeguards, earlier interventions, and a new commitment to public safety reporting."
+  },
+  {
+   "source": "Google DeepMind",
+   "date": "2026-10-30",
+   "title": "Speeding up planning decisions with AI",
+   "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
+   "summary": "Google DeepMind and UK government work together to reduce planning assessment times"
+  }
+ ]
+}
