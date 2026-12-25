@@ -1,0 +1,23 @@
+name: Weekly AI news
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: weekly-news
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/fetch_news.py
+      - name: Save this week's news
+        env:
+          COMMIT_EMAIL: ${{ vars.COMMIT_EMAIL || 'patibrijesh@users.noreply.github.com' }}
+        run: |
+          git config user.name "Pati Brijesh"
+          git config user.email "$COMMIT_EMAIL"
+          git add news.json
+          git diff --cached --quiet || { git commit -qm "News $(date -u +%F)" && git push -q; }
