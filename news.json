@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-25T21:20:13Z",
+ "updated": "2026-12-28T16:37:25Z",
  "items": [
+  {
+   "source": "AWS",
+   "date": "2026-12-28",
+   "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+   "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+   "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands."
+  },
   {
    "source": "AWS",
    "date": "2026-12-24",
@@ -258,20 +265,6 @@
    "date": "2026-12-01",
    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "summary": ""
-  },
-  {
-   "source": "Hugging Face",
-   "date": "2026-11-28",
-   "title": "Evaluating agents entirely on the Hub",
-   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
-   "summary": ""
-  },
-  {
-   "source": "Hugging Face",
-   "date": "2026-11-27",
-   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-   "url": "https://huggingface.co/blog/video-trainium3",
    "summary": ""
   }
  ]
